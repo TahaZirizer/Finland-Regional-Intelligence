@@ -1,8 +1,10 @@
 # Finland Regional Intelligence
 
+[![CI](https://github.com/TahaZirizer/Finland-Regional-Intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/TahaZirizer/Finland-Regional-Intelligence/actions/workflows/ci.yml)
+
 An interactive dashboard of population and unemployment trends across all 308 Finnish municipalities, built on official open data from Statistics Finland.
 
-**Live app:** [add your Streamlit link here]
+**▶ Live app:** https://finland-regional-intelligence-asghpotmwmzkqpas4gc5tz.streamlit.app/
 
 ## What it does
 
@@ -13,7 +15,7 @@ An interactive dashboard of population and unemployment trends across all 308 Fi
 - Compares Lappeenranta with other Finnish university cities
 - Links population growth to unemployment (scatter plot + correlation)
 - Interactive Streamlit dashboard with filters, charts and CSV export
-- Automated tests with pytest
+- Automated tests with pytest, run on every push with GitHub Actions
 
 ## Data sources
 
@@ -66,8 +68,9 @@ streamlit run app.py                # open the dashboard
 
 - Statistics Finland uses current municipality boundaries for the whole time series, so municipal mergers can affect long-term comparisons.
 - The university-city list is a selected comparison group, not a complete list.
+- About 20 municipality-year unemployment values are blank in the source data and are excluded from charts.
 - Correlation between growth and unemployment shows association, not causation.
 
 ## Author
 
-[Your name] – Computational Engineering, LUT University
+**Taha Zirizer** – LUT University · GitHub: [@TahaZirizer](https://github.com/TahaZirizer)
