@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets
+.env
+
+# Generated data (rebuilt by: python -m src.pipeline)
+data/*.csv
+data/*.db
+
+# Editors / OS
+.vscode/
+.DS_Store
+Thumbs.db
